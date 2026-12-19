@@ -77,8 +77,8 @@ library
                       LimCalc.Pretty
                       LimCalc.Core.ExprJSON
     build-depends:
-        base ^>=4.20.2.0,
-        containers >= 0.7 && < 0.8,
+        base >=4.20.2.0 && <4.23,
+        containers >= 0.7 && < 0.9,
         aeson >= 2.3.0 && < 2.4
     hs-source-dirs:   src
     default-language: GHC2021
@@ -90,7 +90,7 @@ test-suite limcalc-test
     hs-source-dirs:   test
     main-is:          Main.hs
     build-depends:
-        base ^>=4.20.2.0,
+        base >=4.20.2.0 && <4.23,
         limcalc,
         tasty,
         tasty-hunit,
@@ -102,8 +102,8 @@ executable limcalc-cli
     hs-source-dirs:   app
     main-is:          Main.hs
     build-depends:
-        base ^>=4.20.2.0,
+        base >=4.20.2.0 && <4.23,
         limcalc,
         aeson >= 2.3.0 && < 2.4,
         bytestring >= 0.12.2 && < 0.13,
-        containers >= 0.7 && < 0.8
+        containers >= 0.7 && < 0.9
